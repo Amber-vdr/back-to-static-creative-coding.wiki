@@ -1,6 +1,6 @@
 Neem eens een kijkje door mijn wiki:
 
-* 🔍  [Analyseren]()
+* 🔍  [Analyseren](https://github.com/Amberhva/back-to-static-creative-coding/wiki/%F0%9F%94%8D-Analyseren)
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
 * 📑  [Integreren]()
