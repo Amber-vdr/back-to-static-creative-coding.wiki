@@ -75,9 +75,9 @@ Hierna heb ik alle verschillende particles aangeroepen in de CSS en ieder een ve
 ```
 
 # Spike 2
-Ik heb voor het idee niet al te interessante code gebruikt omdat ik de focus meer heb gelegd op compositie. Ik heb wel voor het eerst gebruik gemaakt van grid. Ik ben nog beetje aan het leren hoe ik dit moet doen, maar tot nu toe is mijn ervaring met grid best positief. 
+Ik heb voor het idee niet al te interessante code gebruikt omdat ik de focus meer heb gelegd op compositie. Ik heb wel voor het eerst gebruik gemaakt van grid. Ik ben nog beetje aan het leren hoe ik dit moet doen, maar tot nu toe is mijn ervaring met grid best positief. Ik ben nog niet toegekomen aan het animeren van de background, dit wilde ik later in de week nog toevoegen.
 
-```html
+```css
 main {
     display: grid;
     grid-template-rows: 1fr 1fr; 
