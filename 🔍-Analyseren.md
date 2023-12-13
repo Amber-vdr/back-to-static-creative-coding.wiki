@@ -1,4 +1,4 @@
-### Spike 1
+# Spike 1
 ## Mijn concept roulette
 Ik heb als concept roulette een gravitational abstract gradient card gekregen. Nadat ik mijn concept had, ben ik doorgegaan naar Pinterest om inspiratie op te doen voor ideeën.
 
@@ -8,7 +8,7 @@ Ik heb door Pinterest uiteindelijk het idee gekregen om een soort lava-lampachti
 ![image](https://github.com/Amberhva/back-to-static-creative-coding/assets/112861033/6e595a71-dcd7-4a35-a55c-43d1b54fc9b0)
 
 
-### Spike 2
+# Spike 2
 ## Mijn concept roulette
 In de tweede week had ik als concept roulette **bizarre holographic surreal fullscreen header**.
 
