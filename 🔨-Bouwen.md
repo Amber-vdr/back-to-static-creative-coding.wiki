@@ -1,3 +1,5 @@
+# Spike 1
+
 ## Uiteindelijke idee
 Ik heb in plaats van de cards, de footer gekozen. Ik vond het lava-lamp idee te leuk en wilde het graag maken, alleen zijn de kaartjes te klein voor het idee. Uiteindelijk heb ik ervoor gekozen om het lava lamp idee op de footer te doen. 
 
@@ -70,4 +72,21 @@ Hierna heb ik alle verschillende particles aangeroepen in de CSS en ieder een ve
     left: 60%;
     animation-delay: 2s;
   }
+```
+
+# Spike 2
+Ik heb voor het idee niet al te interessante code gebruikt omdat ik de focus meer heb gelegd op compositie. Ik heb wel voor het eerst gebruik gemaakt van grid. Ik ben nog beetje aan het leren hoe ik dit moet doen, maar tot nu toe is mijn ervaring met grid best positief. 
+
+```html
+main {
+    display: grid;
+    grid-template-rows: 1fr 1fr; 
+    grid-template-columns: 1fr 1fr; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(at 30% -5%, #92f2f2, #d6cff1, rgba(255, 255, 255, 0) 25%), radial-gradient(at 50% 70%, #c4f2e5, rgba(255, 255, 255, 0) 30%), radial-gradient(at 70% 0%, #d6cff1, rgba(255, 255, 255, 0) 20%), linear-gradient(75deg, #92f2f2 5%, rgba(255, 255, 255, 0), #a8d0f0, rgba(255, 255, 255, 0), #eed5f2, rgba(255, 255, 255, 0), #d6cff1, rgba(255, 255, 255, 0), #c4f2e5 90%), radial-gradient(at 30% 50%, #92f2f2, rgba(255, 255, 255, 0) 30%), radial-gradient(at 30% 50%, #9cb9fc, rgba(255, 255, 255, 0) 30%), radial-gradient(at 100% 50%, #92f2f2, #c2dcf2, rgba(255, 255, 255, 0) 50%), linear-gradient(115deg, #92f2f2 5%, #a8d0f0 10%, #d6cff1, #eed5f2 20%, #a8d0f0, #a8d0f0 30%, #d6cff1, #c2dcf2 40%, #92f2f2, #a8d0f0 70%);
+}
 ```
