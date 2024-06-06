@@ -1,6 +1,6 @@
 # Spike 1
 ## Mijn concept roulette
-Ik heb als concept roulette een gravitational abstract gradient card gekregen. Nadat ik mijn concept had, ben ik doorgegaan naar Pinterest om inspiratie op te doen voor ideeën.
+Ik heb als concept roulette een **gravitational abstract gradient card** gekregen. Nadat ik mijn concept had, ben ik doorgegaan naar Pinterest om inspiratie op te doen voor ideeën.
 
 ## Pinterest
 Ik heb door Pinterest uiteindelijk het idee gekregen om een soort lava-lampachtige achtergrond te gaan maken voor de cards. Mijn eerste idee was een levendige, bewegende gradient, maar ik vond het lava idee uiteindelijk leuker en ben daarvoor gegaan.
